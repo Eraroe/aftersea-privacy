@@ -1,59 +1,84 @@
-# aftersea-privacy
-Privacy Policy
+Aftersea – Privacy Policy
 
-Last updated: July 21, 2026
+Last Updated: December 4, 2026
 
-Thank you for playing our game.
+Thank you for playing Aftersea!
 
-This Privacy Policy explains how the Game collects, uses, and protects information when you use our application.
+This Privacy Policy explains how information may be collected, used, and processed when you use our mobile game Aftersea (hereinafter referred to as the "Game").
 
-Information We Collect
+Developer: Eraroe
+Contact Email: eraroe.official@gmail.com
 
-The Game does not collect, store, or share any personally identifiable information.
+1. Information We Collect
 
-Depending on your device and platform, certain information may be collected automatically by the operating system or third-party services, such as:
+The Game does not require users to create an account, register, or provide personal information to play.
 
-Device model
-Operating system version
-Crash reports
-Anonymous usage statistics
+The Developer does not directly collect, store, or maintain a database of users' personal information.
 
-This information is used solely to improve the performance and stability of the Game.
+However, certain technical information may be automatically collected or processed by third-party services, particularly Google AdMob, which is used to display advertisements.
 
-Third-Party Services
+This information may include:
 
-The Game may use third-party services that may collect information according to their own privacy policies. These services may include:
+Device information and device model.
+Operating system version.
+Advertising identifiers.
+IP address.
+Approximate location information.
+Advertising interaction and diagnostic information.
+2. Third-Party Services
 
-Google Play Services
-Apple Game Center
-Google AdMob (if advertisements are enabled)
-Firebase Analytics (if analytics are enabled)
-Firebase Crashlytics (if crash reporting is enabled)
+The Game uses Google AdMob, an advertising service provided by Google LLC, to display advertisements.
 
-Please refer to the respective privacy policies of these services for more information.
+Google AdMob may collect and process certain information automatically to provide, personalize, and improve advertising services, in accordance with its own privacy policies and applicable laws.
 
-Advertising
+For more information, please review Google's privacy policies:
 
-If the Game displays advertisements, advertising providers may collect anonymous information to provide and improve advertising services.
+Google Privacy Policy:
+https://policies.google.com/privacy
 
-The Game does not sell your personal information.
+Google AdMob:
+https://policies.google.com/technologies/ads
 
-Children's Privacy
+3. Advertising
 
-The Game is intended for a general audience.
+The Game may display advertisements provided by Google AdMob.
 
-We do not knowingly collect personal information from children. If you believe that a child has provided personal information, please contact us so we can take appropriate action.
+Advertisements may be personalized or non-personalized depending on your location, applicable laws, device settings, and available consent options.
 
-Data Security
+The Developer does not directly collect advertising information or sell users' personal information.
 
-We take reasonable measures to protect any information processed by the Game. However, no method of electronic storage or transmission over the Internet is completely secure.
+4. Data Sharing
 
-Changes to This Privacy Policy
+The Developer does not directly sell, rent, or share users' personal information.
 
-We may update this Privacy Policy from time to time. Any changes will be posted on this page with the updated effective date.
+However, Google AdMob may process and share certain information as necessary to provide advertising services, in accordance with Google's applicable policies.
 
-Contact
+5. Children's Privacy
 
-If you have any questions about this Privacy Policy, please contact us at:
+The Developer does not knowingly collect personal information directly from children.
+
+The Game does not require account registration or personal information to be used.
+
+Advertising services integrated into the Game may process certain information in accordance with their own policies and applicable child privacy regulations.
+
+6. Data Security
+
+The Developer does not maintain a separate database of users' personal information.
+
+Information processed by third-party services is subject to their respective security practices and privacy policies.
+
+No method of electronic transmission or storage is completely secure.
+
+7. Changes to This Privacy Policy
+
+The Developer may update this Privacy Policy from time to time.
+
+Any changes will be published on this page with an updated Last Updated date.
+
+8. Contact Information
+
+If you have any questions or concerns regarding this Privacy Policy, please contact the Developer:
+
+Developer: Eraroe
 
 Email: eraroe.official@gmail.com
